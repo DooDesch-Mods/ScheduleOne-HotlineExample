@@ -29,7 +29,7 @@ Hud.RegisterPanel("MyMod", "My Mod")
 That is it - no `OnGUI`, no uGUI, no per-mod hotkey. Hotline draws the window; the player presses its master
 key (F6) to open the overlay and your panel is there alongside every other mod's. See
 `HotlineExample/Core.cs` for the working version, and the
-[Hotline wiki](https://github.com/DooDesch-Mods/ScheduleOne-Hotline/wiki) for the full API.
+[Hotline wiki](https://docs.doodesch.de/mods/hotline/) for the full API.
 
 ## Integration
 
