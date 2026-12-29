@@ -1,5 +1,7 @@
 # Hotline Example - the modder API for Hotline
 
+> ⚠️ **Deprecated.** Hotline is deprecated, so this example is no longer maintained. For your own mod UI, use [Sideload](https://www.nexusmods.com/schedule1/mods/2360).
+
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/hotlineexample](https://support.doodesch.de/hotlineexample).
 
 A minimal example mod showing how to give your Schedule I mod a panel in the
